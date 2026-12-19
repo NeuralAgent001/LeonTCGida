@@ -6,6 +6,10 @@
 
 Tired of hunting collectible cards all over Leonida? LEONIDA TCG turns card collecting into a real trading card game.
 
+## 🎬 Official Trailer
+
+https://github.com/user-attachments/assets/e10844ea-7508-4db5-9171-10ce8d5d34a7
+
 ## Features
 
 - **Booster packs at pawn shops**: lock on to the clerk and buy a pack for $20.
