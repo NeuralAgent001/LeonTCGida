@@ -50,7 +50,6 @@ Each pack holds 5 cards, and the 5th card is at least Bronze.
 | Action | Controller | Keyboard |
 |---|---|---|
 | Buy a pack (at a pawn shop clerk) | LT on the clerk, then X | Right mouse on the clerk, then X |
-| Buy a pack (near a pawn shop, no clerk) | LB + D-pad down | F3 |
 | Open a pack / the binder | "LEONIDA TCG Booster" / "LEONIDA TCG Binder" in the weapon wheel (tools slot) | same |
 | Pack: tear open, flip cards | A | Enter |
 | Pack: show all cards | Y | Space |
