@@ -2,9 +2,9 @@
 
 ![LEONIDA TCG](images/banner.jpg)
 
-**A trading card mod for GTA VI (VISE)**
+**A trading card mod (Working with VISE)**
 
-Tired of hunting collectible cards all over Leonida? LEONIDA TCG turns card collecting into a real trading card game, right inside GTA VI.
+Tired of hunting collectible cards all over Leonida? LEONIDA TCG turns card collecting into a real trading card game.
 
 ## Features
 
@@ -30,8 +30,7 @@ Each pack holds 5 cards, and the 5th card is at least Bronze.
 
 ## Requirements
 
-- GTA VI, game build **1.0.2.1**
-- **VISE Runner 0.6.0** (with vise-luau, vise-mnk and the `scripts\lib` library shipped with VISE)
+- **VISE Runner 0.6.0** (minimal version) (with vise-luau, vise-mnk and the `scripts\lib` library shipped with VISE)
 
 ## Installation
 
@@ -69,4 +68,4 @@ Delete `plugins\tcg-cards.asi`, `scripts\tcg*.luau`, `scripts\lib\tcg_*.luau` an
 
 ---
 
-*Unofficial fan mod. Not affiliated with Rockstar Games or Take-Two Interactive. Card artwork comes from the game and belongs to its owners.*
+*Unofficial fan mod.
