@@ -55,7 +55,6 @@ Each pack holds 5 cards, and the 5th card is at least Bronze.
 | Pack: close | A or B | Enter or Esc |
 | Binder: change set | LB / RB | Q / E |
 | Binder: change page | Left / Right | Left / Right |
-| Binder: sell duplicates (at a pawn shop) | X | S |
 | Binder: close | B | Esc |
 
 ## Version safety
