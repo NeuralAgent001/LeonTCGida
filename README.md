@@ -10,11 +10,20 @@ Tired of hunting collectible cards all over Leonida? LEONIDA TCG turns card coll
 
 https://github.com/user-attachments/assets/e10844ea-7508-4db5-9171-10ce8d5d34a7
 
+## 🆕 Version 1.1
+
+![Update 1.1: 66 new cards](images/update-1.1.jpg)
+
+- **66 new cards in 6 new sets**: *B&W Wasted*, *A Better Paradise*, *Leonida Unfiltered*, *Urban Legends*, *Midnight Motors* and *Consume!*
+- **Over 3 times smaller download**: images are unpacked automatically on first launch.
+- **Works with frame generation** (use borderless windowed mode).
+- **Smoother start**: no more freezes, stutters or card notifications when a game loads.
+
 ## Features
 
 - **Booster packs at pawn shops**: lock on to the clerk and buy a pack for $20.
 - **Pack opening**: tear it open with its own animation and music, then flip your 5 cards one by one.
-- **490 cards across 19 sets**. Some are rarer than others... good luck.
+- **556 cards across 25 sets**. Some are rarer than others... good luck.
 - **Your own binder**: browse your collection set by set and see what you're still missing.
 - **Sell your duplicates** at any pawn shop.
 - **In-game collection**: every card you pull is also added to your safehouse collection.
@@ -32,6 +41,14 @@ Each pack holds 5 cards, and the 5th card is at least Bronze.
 | Silver | 3% | 30% |
 | Gold | 1% | 10% |
 
+Any card can also be replaced by one from a special set:
+
+| Special set | Chance |
+|---|---|
+| Uncommon (the 5 other new sets) | about 1 pack in 3 |
+| B&W Wasted | about 1 pack in 8 |
+| Leonida Legendary | even rarer... |
+
 ## Requirements
 
 - **VISE Runner 0.6.0** (minimal version) (with vise-luau, vise-mnk and the `scripts\lib` library shipped with VISE)
@@ -46,7 +63,9 @@ Each pack holds 5 cards, and the 5th card is at least Bronze.
    scripts\lib\tcg_*.luau
    scripts\tcg\        (images and sounds)
    ```
-3. Start the game. After a few minutes, a tip tells you that card boosters are now sold at pawn shops.
+3. Start the game. The first launch takes a little longer while the images are unpacked. After a few minutes, a tip tells you that card boosters are now sold at pawn shops.
+
+**Updating from v1.0?** Follow the same steps and replace the files when asked. Your cards and boosters are kept.
 
 ## Controls
 
@@ -71,4 +90,4 @@ Delete `plugins\tcg-cards.asi`, `scripts\tcg*.luau`, `scripts\lib\tcg_*.luau` an
 
 ---
 
-*Unofficial fan mod.
+*Unofficial fan mod.*
