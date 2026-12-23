@@ -10,7 +10,12 @@ Tired of hunting collectible cards all over Leonida? LEONIDA TCG turns card coll
 
 https://github.com/user-attachments/assets/e10844ea-7508-4db5-9171-10ce8d5d34a7
 
-## 🆕 Version 1.2
+## 🆕 Version 1.2.1
+
+- **WhatNut controller fix**: buttons and tabs now work for players whose controller was ignored or opened another app.
+- **WhatNut flickering fix**: the phone's home screen no longer flashes over the app.
+
+## Version 1.2
 
 ![Update 1.2: the WhatNut app](images/update-1.2.jpg)
 
