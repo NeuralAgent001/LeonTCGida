@@ -10,7 +10,17 @@ Tired of hunting collectible cards all over Leonida? LEONIDA TCG turns card coll
 
 https://github.com/user-attachments/assets/e10844ea-7508-4db5-9171-10ce8d5d34a7
 
-## 🆕 Version 1.1
+## 🆕 Version 1.2
+
+![Update 1.2: the WhatNut app](images/update-1.2.jpg)
+
+https://github.com/user-attachments/assets/64446c0b-c7de-40bc-855e-8deeda714eff
+
+- **WhatNut, a card trading app on your in-game phone**: daily prices, live auctions, buyers and market news.
+- **Over 3 times less disk space**: about 160 MB once installed instead of 520 MB, with the same image quality.
+- **5 boosters a day**: pawn shops now sell up to 5 boosters per in-game day.
+
+## Version 1.1
 
 ![Update 1.1: 66 new cards](images/update-1.1.jpg)
 
@@ -21,11 +31,11 @@ https://github.com/user-attachments/assets/e10844ea-7508-4db5-9171-10ce8d5d34a7
 
 ## Features
 
-- **Booster packs at pawn shops**: lock on to the clerk and buy a pack for $20.
+- **Booster packs at pawn shops**: lock on to the clerk and buy a pack for $20 (up to 5 per in-game day).
 - **Pack opening**: tear it open with its own animation and music, then flip your 5 cards one by one.
 - **556 cards across 25 sets**. Some are rarer than others... good luck.
 - **Your own binder**: browse your collection set by set and see what you're still missing.
-- **Sell your duplicates** at any pawn shop.
+- **Sell your cards** at any pawn shop, or from your phone with **WhatNut**: market price, live auctions or daily buyers. The money goes to BuckMe.
 - **In-game collection**: every card you pull is also added to your safehouse collection.
 - **4 languages**: English, French, Spanish and Italian, following your game language.
 
@@ -51,21 +61,22 @@ Any card can also be replaced by one from a special set:
 
 ## Requirements
 
-- **VISE Runner 0.6.0** (minimal version) (with vise-luau, vise-mnk and the `scripts\lib` library shipped with VISE)
+- **Compatible with VISE 0.6.0 and newer** (with vise-luau, vise-mnk and the `scripts\lib` library shipped with VISE)
+- **Recommended: VISE 0.9.0 or newer**
 
 ## Installation
 
 1. Close the game.
 2. Download the latest release and extract it **into your VISE folder** (the one holding `plugins` and `scripts`), merging folders. You should end up with:
    ```
-   plugins\tcg-cards.asi
-   scripts\tcg.luau, tcg_art.luau, tcg_coll.luau, tcg_lab.luau, tcg_tool.luau
+   plugins\tcg-cards.asi, tcg-market.asi
+   scripts\tcg.luau, tcg_art.luau, tcg_coll.luau, tcg_lab.luau, tcg_market.luau, tcg_tool.luau
    scripts\lib\tcg_*.luau
-   scripts\tcg\        (images and sounds)
+   scripts\tcg\, scripts\tcg_market\   (images and sounds)
    ```
 3. Start the game. The first launch takes a little longer while the images are unpacked. After a few minutes, a tip tells you that card boosters are now sold at pawn shops.
 
-**Updating from v1.0?** Follow the same steps and replace the files when asked. Your cards and boosters are kept.
+**Updating from an older version?** Follow the same steps and replace the files when asked. Your cards and boosters are kept.
 
 ## Controls
 
@@ -79,6 +90,9 @@ Any card can also be replaced by one from a special set:
 | Binder: change set | LB / RB | Q / E |
 | Binder: change page | Left / Right | Left / Right |
 | Binder: close | B | Esc |
+| WhatNut: open | WhatNut icon on the in-game phone | same |
+| WhatNut: move, select, back | D-pad, A, B | Arrows, Enter, Esc |
+| WhatNut: change tab | LB / RB | Q / E |
 
 ## Version safety
 
@@ -86,7 +100,7 @@ The plugin checks the game code itself at startup, so any launcher works as long
 
 ## Uninstall
 
-Delete `plugins\tcg-cards.asi`, `scripts\tcg*.luau`, `scripts\lib\tcg_*.luau` and the `scripts\tcg` folder.
+Delete `plugins\tcg-cards.asi`, `plugins\tcg-market.asi`, `scripts\tcg*.luau`, `scripts\lib\tcg_*.luau`, and the `scripts\tcg` and `scripts\tcg_market` folders.
 
 ---
 
