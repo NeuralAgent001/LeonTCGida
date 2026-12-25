@@ -109,4 +109,6 @@ Delete `plugins\tcg-cards.asi`, `plugins\tcg-market.asi`, `scripts\tcg*.luau`, `
 
 ---
 
+Everything here is free. If you enjoy it, you can [buy me a coffee](https://buymeacoffee.com/neuralagent001) ☕
+
 *Unofficial fan mod.*
