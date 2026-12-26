@@ -1,50 +1,38 @@
 # LEONIDA TCG
 
-![LEONIDA TCG](images/banner.jpg)
+![LEONIDA TCG: trade with real players, inside a single-player game](images/banner.jpg)
 
 **A trading card mod (Working with VISE)**
 
-Tired of hunting collectible cards all over Leonida? LEONIDA TCG turns card collecting into a real trading card game.
+Tired of hunting collectible cards all over Leonida? LEONIDA TCG turns card collecting into a real trading card game, and now lets you trade with **real players, inside a single-player game**.
 
 ## 🎬 Official Trailer
 
-https://github.com/user-attachments/assets/e10844ea-7508-4db5-9171-10ce8d5d34a7
+https://github.com/user-attachments/assets/e98302ea-c2c3-4d4a-a607-1c47bad7ee95
 
-## 🆕 Version 1.2.1
+## 🆕 New in version 1.3
 
-- **WhatNut controller fix**: buttons and tabs now work for players whose controller was ignored or opened another app.
-- **WhatNut flickering fix**: the phone's home screen no longer flashes over the app.
+A single-player game. No multiplayer. No other players. **Until now.**
 
-## Version 1.2
+- **WhatNut Online**: sell your cards to real players, and buy the ones you're missing.
+- **Your profile**: pick your own name and one of 20 avatars.
+- **Top sellers**: a leaderboard for the week and for all time.
+- **PS4 and PS5 controllers fixed**: they now work directly in WhatNut, when opening packs and in the binder.
 
-![Update 1.2: the WhatNut app](images/update-1.2.jpg)
+## 🛒 Buy boosters
 
-https://github.com/user-attachments/assets/64446c0b-c7de-40bc-855e-8deeda714eff
+![Buy boosters at pawn shops](images/1-buy.jpg)
 
-- **WhatNut, a card trading app on your in-game phone**: daily prices, live auctions, buyers and market news.
-- **Over 3 times less disk space**: about 160 MB once installed instead of 520 MB, with the same image quality.
-- **5 boosters a day**: pawn shops now sell up to 5 boosters per in-game day.
+Walk into any pawn shop, lock on to the clerk and buy a pack for **$20**. Up to 5 packs per in-game day.
 
-## Version 1.1
+## ✨ Rip them open
 
-![Update 1.1: 66 new cards](images/update-1.1.jpg)
+![Rip them open: 5 cards per pack](images/2-open.jpg)
 
-- **66 new cards in 6 new sets**: *B&W Wasted*, *A Better Paradise*, *Leonida Unfiltered*, *Urban Legends*, *Midnight Motors* and *Consume!*
-- **Over 3 times smaller download**: images are unpacked automatically on first launch.
-- **Works with frame generation** (use borderless windowed mode).
-- **Smoother start**: no more freezes, stutters or card notifications when a game loads.
+Tear the pack open with its own animation and music, then flip your **5 cards** one by one. Some are rarer than others... good luck.
 
-## Features
-
-- **Booster packs at pawn shops**: lock on to the clerk and buy a pack for $20 (up to 5 per in-game day).
-- **Pack opening**: tear it open with its own animation and music, then flip your 5 cards one by one.
-- **556 cards across 25 sets**. Some are rarer than others... good luck.
-- **Your own binder**: browse your collection set by set and see what you're still missing.
-- **Sell your cards** at any pawn shop, or from your phone with **WhatNut**: market price, live auctions or daily buyers. The money goes to BuckMe.
-- **In-game collection**: every card you pull is also added to your safehouse collection.
-- **4 languages**: English, French, Spanish and Italian, following your game language.
-
-## Drop rates
+<details>
+<summary><b>See the drop rates</b></summary>
 
 Each pack holds 5 cards, and the 5th card is at least Bronze.
 
@@ -60,21 +48,63 @@ Any card can also be replaced by one from a special set:
 
 | Special set | Chance |
 |---|---|
-| Uncommon (the 5 other new sets) | about 1 pack in 3 |
+| Uncommon (the 5 other original editions) | about 1 pack in 3 |
 | B&W Wasted | about 1 pack in 8 |
 | Leonida Legendary | even rarer... |
+
+</details>
+
+## 🃏 Collect them all
+
+![6 original editions, 25 sets, 556 cards](images/3-sets.jpg)
+
+**556 cards across 25 sets**, including 6 original editions: *Urban Legends*, *A Better Paradise*, *Consume!*, *Leonida Unfiltered*, *Midnight Motors* and *B&W Wasted*. And a few **Legendaries**, if you're lucky.
+
+- **Your own binder**: browse your collection set by set and see what you're still missing.
+- **In-game collection**: every card you pull is also added to your safehouse collection.
+
+## 📱 WhatNut, your card trading app
+
+![WhatNut, the card trading app on your in-game phone](images/4-app.jpg)
+
+An app on your in-game phone, next to all the others. The money goes to BuckMe.
+
+- **Market**: card prices that move every day, and market news.
+- **Offers**: daily buyers contact you. Accept, or push for a better price.
+- **Live auctions**: go live and let the bids climb.
+
+You can also sell your cards at any pawn shop.
+
+## 🌐 WhatNut Online: real players
+
+![Real players, inside a single-player game](images/5-online.jpg)
+
+Put a card up for sale in your solo game. A real player buys it in *theirs*. You get paid in *yours*.
+
+Open WhatNut on your in-game phone, go to the **Online** tab and join the market.
+
+- **Buy**: the price is taken from your BuckMe and the card joins your collection.
+- **Sell**: pick a card and set your price. It leaves your collection, and you can take it back until someone buys it.
+- **Collect**: once it's sold, get your money in *My sales*. BuckMe needs enough room for the full amount; if it's full, your money waits for you.
+- **Fair play**: 10 sales and 10 purchases a day, 1 Legendary for sale a day, and a highest price for each card. Two players on the same internet connection can't trade with each other.
+- **Save your game** after collecting money or taking a card back. Reloading an older save would lose it.
+- **If a sale isn't confirmed** after a menu changed your money, reload your save and try again.
+- **Privacy**: the server keeps your chosen name, avatar, sales and a scrambled print of your connection, never the address itself. You can delete your account in the app.
+
+Online is optional: everything else works without it.
 
 ## Requirements
 
 - **Compatible with VISE 0.6.0 and newer** (with vise-luau, vise-mnk and the `scripts\lib` library shipped with VISE)
 - **Recommended: VISE 0.9.0 or newer**
+- **4 languages**: English, French, Spanish and Italian, following your game language
 
 ## Installation
 
 1. Close the game.
 2. Download the latest release and extract it **into your VISE folder** (the one holding `plugins` and `scripts`), merging folders. You should end up with:
    ```
-   plugins\tcg-cards.asi, tcg-market.asi
+   plugins\tcg-cards.asi, tcg-market.asi, tcg-market.ini
    scripts\tcg.luau, tcg_art.luau, tcg_coll.luau, tcg_lab.luau, tcg_market.luau, tcg_tool.luau
    scripts\lib\tcg_*.luau
    scripts\tcg\, scripts\tcg_market\   (images and sounds)
@@ -105,7 +135,30 @@ The plugin checks the game code itself at startup, so any launcher works as long
 
 ## Uninstall
 
-Delete `plugins\tcg-cards.asi`, `plugins\tcg-market.asi`, `scripts\tcg*.luau`, `scripts\lib\tcg_*.luau`, and the `scripts\tcg` and `scripts\tcg_market` folders.
+Delete `plugins\tcg-cards.asi`, `plugins\tcg-market.asi`, `plugins\tcg-market.ini`, `scripts\tcg*.luau`, `scripts\lib\tcg_*.luau`, and the `scripts\tcg` and `scripts\tcg_market` folders.
+
+<details>
+<summary><b>Previous versions</b></summary>
+
+### Version 1.2.1
+
+- **WhatNut controller fix**: buttons and tabs now work for players whose controller was ignored or opened another app.
+- **WhatNut flickering fix**: the phone's home screen no longer flashes over the app.
+
+### Version 1.2
+
+- **WhatNut, a card trading app on your in-game phone**: daily prices, live auctions, buyers and market news.
+- **Over 3 times less disk space**: about 160 MB once installed instead of 520 MB, with the same image quality.
+- **5 boosters a day**: pawn shops now sell up to 5 boosters per in-game day.
+
+### Version 1.1
+
+- **66 new cards in 6 new sets**: *B&W Wasted*, *A Better Paradise*, *Leonida Unfiltered*, *Urban Legends*, *Midnight Motors* and *Consume!*
+- **Over 3 times smaller download**: images are unpacked automatically on first launch.
+- **Works with frame generation** (use borderless windowed mode).
+- **Smoother start**: no more freezes, stutters or card notifications when a game loads.
+
+</details>
 
 ---
 
