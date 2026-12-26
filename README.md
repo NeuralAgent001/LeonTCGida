@@ -163,5 +163,5 @@ Delete `plugins\tcg-cards.asi`, `plugins\tcg-market.asi`, `plugins\tcg-market.in
 ---
 
 Everything here is free. If you enjoy it, you can [buy me a coffee](https://buymeacoffee.com/neuralagent001) ☕
-
+https://www.libertycity.net/user/Neural001/
 *Unofficial fan mod.*
